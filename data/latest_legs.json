@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T00:32:02.618749+00:00",
-  "batch_id": "20261218T235714Z",
+  "generated_at": "2026-12-19T11:13:32.968622+00:00",
+  "batch_id": "20261219T103838Z",
   "expected_searches": 192,
   "completed_searches": 192,
   "legs": [
@@ -12,8 +12,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=JPA&adultos=2&criancas=0&bebes=0&ida=26-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-18T23:58:42.828661+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:40:08.062134+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -24,8 +24,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=JPA&adultos=2&criancas=0&bebes=0&ida=27-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-18T23:58:42.631279+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:40:06.902838+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -36,8 +36,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=JPA&adultos=2&criancas=0&bebes=0&ida=28-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-18T23:58:42.882045+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:40:08.674264+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -48,8 +48,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=JPA&adultos=2&criancas=0&bebes=0&ida=29-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-18T23:58:43.032973+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:40:07.539429+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -60,8 +60,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=JPA&adultos=2&criancas=0&bebes=0&ida=30-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-18T23:58:43.044216+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:40:08.673920+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -72,8 +72,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=JPA&adultos=2&criancas=0&bebes=0&ida=31-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-18T23:58:42.247982+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:40:08.330691+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -84,8 +84,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=SSA&adultos=2&criancas=0&bebes=0&ida=26-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-18T23:58:43.130520+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:40:06.695198+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -96,8 +96,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=SSA&adultos=2&criancas=0&bebes=0&ida=27-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-18T23:58:43.287111+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:40:07.660543+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -108,8 +108,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=SSA&adultos=2&criancas=0&bebes=0&ida=28-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:00:08.984272+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:41:33.529825+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -120,8 +120,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=SSA&adultos=2&criancas=0&bebes=0&ida=29-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:00:09.490057+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:41:34.081818+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -132,8 +132,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=SSA&adultos=2&criancas=0&bebes=0&ida=30-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:00:10.128905+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:41:35.516009+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -144,8 +144,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=SSA&adultos=2&criancas=0&bebes=0&ida=31-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:00:10.742092+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:41:34.916857+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -156,8 +156,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=IOS&adultos=2&criancas=0&bebes=0&ida=26-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:00:10.918211+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:41:35.925744+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -168,8 +168,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=IOS&adultos=2&criancas=0&bebes=0&ida=27-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:00:10.881166+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:41:36.392119+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -180,8 +180,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=IOS&adultos=2&criancas=0&bebes=0&ida=28-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:00:10.678691+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:41:36.884543+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -192,8 +192,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=IOS&adultos=2&criancas=0&bebes=0&ida=29-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:00:11.020137+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:41:36.942947+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -204,8 +204,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=IOS&adultos=2&criancas=0&bebes=0&ida=30-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:01:35.731798+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:43:00.265805+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -216,8 +216,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=IOS&adultos=2&criancas=0&bebes=0&ida=31-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:01:36.287138+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:43:01.155164+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -228,8 +228,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=BPS&adultos=2&criancas=0&bebes=0&ida=26-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:01:37.440920+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:43:02.099445+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -240,8 +240,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=BPS&adultos=2&criancas=0&bebes=0&ida=27-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:01:38.094375+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:43:02.829192+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -252,8 +252,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=BPS&adultos=2&criancas=0&bebes=0&ida=28-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:01:37.999553+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:43:03.089295+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -264,8 +264,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=BPS&adultos=2&criancas=0&bebes=0&ida=29-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:01:38.459427+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:43:04.331894+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -276,8 +276,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=BPS&adultos=2&criancas=0&bebes=0&ida=30-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:01:38.729584+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:43:04.101172+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -288,8 +288,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=BPS&adultos=2&criancas=0&bebes=0&ida=31-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:01:38.729351+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:43:04.387886+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -300,8 +300,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=MCZ&adultos=2&criancas=0&bebes=0&ida=26-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:03:02.330371+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:44:27.006253+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -312,8 +312,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=MCZ&adultos=2&criancas=0&bebes=0&ida=27-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:03:02.929782+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:44:28.046231+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -324,8 +324,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=MCZ&adultos=2&criancas=0&bebes=0&ida=28-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:03:04.244583+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:44:29.330933+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -336,8 +336,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=MCZ&adultos=2&criancas=0&bebes=0&ida=29-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:03:04.914868+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:44:30.119996+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -348,8 +348,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=MCZ&adultos=2&criancas=0&bebes=0&ida=30-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:03:05.368492+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:44:30.734805+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -360,8 +360,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=MCZ&adultos=2&criancas=0&bebes=0&ida=31-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:03:05.518058+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:44:31.920551+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -372,8 +372,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=NAT&adultos=2&criancas=0&bebes=0&ida=26-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:03:05.954626+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:44:31.925663+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -384,8 +384,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=NAT&adultos=2&criancas=0&bebes=0&ida=27-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:03:05.959064+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:44:31.627604+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -396,8 +396,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=NAT&adultos=2&criancas=0&bebes=0&ida=28-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:04:28.910188+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:45:53.785658+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -408,8 +408,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=NAT&adultos=2&criancas=0&bebes=0&ida=29-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:04:29.611487+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:45:55.042257+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -420,8 +420,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=NAT&adultos=2&criancas=0&bebes=0&ida=30-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:04:31.017271+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:45:56.368611+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -432,8 +432,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=NAT&adultos=2&criancas=0&bebes=0&ida=31-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:04:31.643972+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:45:57.147038+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -444,8 +444,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=FOR&adultos=2&criancas=0&bebes=0&ida=26-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:04:32.217781+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:45:58.062257+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -456,8 +456,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=FOR&adultos=2&criancas=0&bebes=0&ida=27-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:04:32.311878+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:45:59.387228+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -468,8 +468,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=FOR&adultos=2&criancas=0&bebes=0&ida=28-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:04:32.959695+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:45:59.012127+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -480,8 +480,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=FOR&adultos=2&criancas=0&bebes=0&ida=29-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:04:33.003702+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:45:59.439554+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -492,8 +492,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=FOR&adultos=2&criancas=0&bebes=0&ida=30-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:05:55.493760+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:47:20.473072+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -504,8 +504,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=FOR&adultos=2&criancas=0&bebes=0&ida=31-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:05:56.283892+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:47:21.805943+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -516,8 +516,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=REC&adultos=2&criancas=0&bebes=0&ida=26-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:05:57.746155+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:47:23.162933+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -528,8 +528,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=REC&adultos=2&criancas=0&bebes=0&ida=27-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:05:58.384008+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:47:24.053454+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -540,8 +540,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=REC&adultos=2&criancas=0&bebes=0&ida=28-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:05:59.023991+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:47:25.320087+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -552,8 +552,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=REC&adultos=2&criancas=0&bebes=0&ida=29-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:05:59.085764+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:47:26.397784+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -564,8 +564,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=REC&adultos=2&criancas=0&bebes=0&ida=30-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:05:59.962034+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:47:27.129386+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -576,8 +576,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=REC&adultos=2&criancas=0&bebes=0&ida=31-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:05:59.919274+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:47:26.967554+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -588,8 +588,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=AJU&adultos=2&criancas=0&bebes=0&ida=26-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:07:22.049996+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:48:47.159706+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -600,8 +600,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=AJU&adultos=2&criancas=0&bebes=0&ida=27-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:07:22.941436+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:48:48.654257+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -612,8 +612,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=AJU&adultos=2&criancas=0&bebes=0&ida=28-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:07:24.409573+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:48:50.046177+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -624,8 +624,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=AJU&adultos=2&criancas=0&bebes=0&ida=29-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:07:25.055814+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:48:51.048501+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -636,8 +636,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=AJU&adultos=2&criancas=0&bebes=0&ida=30-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:07:25.793196+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:48:52.182214+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -648,8 +648,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=AJU&adultos=2&criancas=0&bebes=0&ida=31-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:07:25.904090+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:48:53.185715+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -660,8 +660,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=SLZ&adultos=2&criancas=0&bebes=0&ida=26-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:07:26.848065+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:48:53.912998+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -672,8 +672,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=SLZ&adultos=2&criancas=0&bebes=0&ida=27-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:07:26.847862+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:48:54.118285+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -684,8 +684,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=SLZ&adultos=2&criancas=0&bebes=0&ida=28-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:08:48.656576+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:50:13.923758+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -696,8 +696,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=SLZ&adultos=2&criancas=0&bebes=0&ida=29-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:08:49.733166+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:50:15.531881+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -708,8 +708,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=SLZ&adultos=2&criancas=0&bebes=0&ida=30-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:08:51.122217+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:50:16.942786+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -720,8 +720,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=SLZ&adultos=2&criancas=0&bebes=0&ida=31-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:08:51.668250+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:50:18.054130+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -732,8 +732,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=JJD&adultos=2&criancas=0&bebes=0&ida=26-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:08:52.672411+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:50:19.094540+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -744,8 +744,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=JJD&adultos=2&criancas=0&bebes=0&ida=27-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:08:52.694036+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:50:19.968251+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -756,8 +756,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=JJD&adultos=2&criancas=0&bebes=0&ida=28-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:08:53.656797+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:50:20.853847+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -768,8 +768,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=JJD&adultos=2&criancas=0&bebes=0&ida=29-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:08:53.656501+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:50:21.031670+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -780,8 +780,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=JJD&adultos=2&criancas=0&bebes=0&ida=30-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:10:15.268331+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:51:40.703222+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -792,8 +792,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=JJD&adultos=2&criancas=0&bebes=0&ida=31-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:10:16.355253+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:51:42.376747+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -804,8 +804,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=TXF&adultos=2&criancas=0&bebes=0&ida=26-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:10:17.821864+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:51:44.286243+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -816,8 +816,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=TXF&adultos=2&criancas=0&bebes=0&ida=27-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:10:18.429885+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:51:45.248484+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -828,8 +828,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=TXF&adultos=2&criancas=0&bebes=0&ida=28-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:10:19.387385+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:51:46.256867+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -840,8 +840,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=TXF&adultos=2&criancas=0&bebes=0&ida=29-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:10:19.433612+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:51:47.337706+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -852,8 +852,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=TXF&adultos=2&criancas=0&bebes=0&ida=30-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:10:20.460730+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:51:48.167597+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -864,8 +864,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=CNF&para=TXF&adultos=2&criancas=0&bebes=0&ida=31-12-2026&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:10:20.478086+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:51:48.213726+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -876,8 +876,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JPA&para=CNF&adultos=2&criancas=0&bebes=0&ida=02-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:11:41.833843+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:53:07.485456+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -888,8 +888,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JPA&para=CNF&adultos=2&criancas=0&bebes=0&ida=03-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:11:43.130704+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:53:09.364671+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -900,8 +900,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JPA&para=CNF&adultos=2&criancas=0&bebes=0&ida=04-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:11:44.533284+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:53:11.282328+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -912,8 +912,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JPA&para=CNF&adultos=2&criancas=0&bebes=0&ida=05-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:11:45.188509+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:53:12.304831+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -924,8 +924,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JPA&para=CNF&adultos=2&criancas=0&bebes=0&ida=06-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:11:46.160987+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:53:13.296881+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -936,8 +936,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JPA&para=CNF&adultos=2&criancas=0&bebes=0&ida=07-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:11:46.160815+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:53:14.332935+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -948,8 +948,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JPA&para=CNF&adultos=2&criancas=0&bebes=0&ida=08-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:11:47.250397+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:53:15.317368+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -960,8 +960,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JPA&para=CNF&adultos=2&criancas=0&bebes=0&ida=09-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:11:47.267765+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:53:15.342479+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -972,8 +972,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JPA&para=CNF&adultos=2&criancas=0&bebes=0&ida=10-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:13:08.381725+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:54:34.300766+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -984,8 +984,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JPA&para=CNF&adultos=2&criancas=0&bebes=0&ida=11-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:13:09.854115+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:54:36.359827+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -996,8 +996,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SSA&para=CNF&adultos=2&criancas=0&bebes=0&ida=02-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:13:11.228609+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:54:38.350663+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1008,8 +1008,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SSA&para=CNF&adultos=2&criancas=0&bebes=0&ida=03-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:13:11.922215+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:54:39.354084+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1020,8 +1020,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SSA&para=CNF&adultos=2&criancas=0&bebes=0&ida=04-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:13:13.077900+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:54:40.217033+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1032,8 +1032,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SSA&para=CNF&adultos=2&criancas=0&bebes=0&ida=05-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:13:12.990183+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:54:41.221211+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1044,8 +1044,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SSA&para=CNF&adultos=2&criancas=0&bebes=0&ida=06-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:13:14.106287+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:54:42.598370+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1056,8 +1056,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SSA&para=CNF&adultos=2&criancas=0&bebes=0&ida=07-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:13:14.077107+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:54:42.505174+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1068,8 +1068,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SSA&para=CNF&adultos=2&criancas=0&bebes=0&ida=08-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:14:34.957507+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:56:01.030524+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1080,8 +1080,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SSA&para=CNF&adultos=2&criancas=0&bebes=0&ida=09-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:14:36.531532+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:56:03.352523+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1092,8 +1092,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SSA&para=CNF&adultos=2&criancas=0&bebes=0&ida=10-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:14:37.941775+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:56:05.345776+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1104,8 +1104,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SSA&para=CNF&adultos=2&criancas=0&bebes=0&ida=11-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:14:38.730982+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:56:06.424204+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1116,8 +1116,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=IOS&para=CNF&adultos=2&criancas=0&bebes=0&ida=02-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:14:39.795608+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:56:07.322250+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1128,8 +1128,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=IOS&para=CNF&adultos=2&criancas=0&bebes=0&ida=03-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:14:39.869040+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:56:08.127136+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1140,8 +1140,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=IOS&para=CNF&adultos=2&criancas=0&bebes=0&ida=04-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:14:40.825511+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:56:09.353284+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1152,8 +1152,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=IOS&para=CNF&adultos=2&criancas=0&bebes=0&ida=05-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:14:41.005478+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:56:09.549649+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1164,8 +1164,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=IOS&para=CNF&adultos=2&criancas=0&bebes=0&ida=06-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:16:01.649288+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:57:27.806019+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1176,8 +1176,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=IOS&para=CNF&adultos=2&criancas=0&bebes=0&ida=07-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:16:03.282347+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:57:30.343319+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1188,8 +1188,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=IOS&para=CNF&adultos=2&criancas=0&bebes=0&ida=08-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:16:04.692995+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:57:32.351915+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1200,8 +1200,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=IOS&para=CNF&adultos=2&criancas=0&bebes=0&ida=09-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:16:05.480511+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:57:33.249406+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1212,8 +1212,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=IOS&para=CNF&adultos=2&criancas=0&bebes=0&ida=10-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:16:06.542034+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:57:34.148146+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1224,8 +1224,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=IOS&para=CNF&adultos=2&criancas=0&bebes=0&ida=11-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:16:06.806499+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:57:34.896585+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1236,8 +1236,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=BPS&para=CNF&adultos=2&criancas=0&bebes=0&ida=02-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:16:07.542938+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:57:36.227323+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1248,8 +1248,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=BPS&para=CNF&adultos=2&criancas=0&bebes=0&ida=03-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:16:07.865224+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:57:36.559976+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1260,8 +1260,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=BPS&para=CNF&adultos=2&criancas=0&bebes=0&ida=04-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:17:28.267587+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:58:54.513429+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1272,8 +1272,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=BPS&para=CNF&adultos=2&criancas=0&bebes=0&ida=05-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:17:29.952563+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:58:57.140672+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1284,8 +1284,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=BPS&para=CNF&adultos=2&criancas=0&bebes=0&ida=06-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:17:31.421414+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:58:59.144690+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1296,8 +1296,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=BPS&para=CNF&adultos=2&criancas=0&bebes=0&ida=07-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:17:32.186563+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:59:00.053922+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1308,8 +1308,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=BPS&para=CNF&adultos=2&criancas=0&bebes=0&ida=08-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:17:33.227970+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:59:00.960691+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1320,8 +1320,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=BPS&para=CNF&adultos=2&criancas=0&bebes=0&ida=09-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:17:33.614476+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:59:01.604246+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1332,8 +1332,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=BPS&para=CNF&adultos=2&criancas=0&bebes=0&ida=10-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:17:34.273429+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:59:02.989692+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1344,8 +1344,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=BPS&para=CNF&adultos=2&criancas=0&bebes=0&ida=11-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:17:34.742794+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T10:59:03.458237+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1356,8 +1356,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=MCZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=02-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:18:54.907179+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:00:21.145613+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1368,8 +1368,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=MCZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=03-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:18:56.635069+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:00:23.847905+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1380,8 +1380,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=MCZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=04-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:18:58.049964+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:00:25.929124+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1392,8 +1392,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=MCZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=05-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:18:58.938340+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:00:26.873182+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1404,8 +1404,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=MCZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=06-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:18:59.998173+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:00:27.802116+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1416,8 +1416,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=MCZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=07-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:19:00.486397+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:00:28.511247+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1428,8 +1428,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=MCZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=08-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:19:01.094759+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:00:29.737897+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1440,8 +1440,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=MCZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=09-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:19:01.642302+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:00:30.402019+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1452,8 +1452,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=MCZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=10-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:20:21.513359+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:01:47.991443+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1464,8 +1464,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=MCZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=11-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:20:23.297819+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:01:50.784496+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1476,8 +1476,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=NAT&para=CNF&adultos=2&criancas=0&bebes=0&ida=02-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:20:24.720689+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:01:53.069904+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1488,8 +1488,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=NAT&para=CNF&adultos=2&criancas=0&bebes=0&ida=03-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:20:25.802938+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:01:53.963621+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1500,8 +1500,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=NAT&para=CNF&adultos=2&criancas=0&bebes=0&ida=04-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:20:26.723062+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:01:54.934367+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1512,8 +1512,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=NAT&para=CNF&adultos=2&criancas=0&bebes=0&ida=05-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:20:27.329362+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:01:55.823924+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1524,8 +1524,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=NAT&para=CNF&adultos=2&criancas=0&bebes=0&ida=06-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:20:27.877653+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:01:56.718810+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1536,8 +1536,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=NAT&para=CNF&adultos=2&criancas=0&bebes=0&ida=07-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:20:28.636716+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:01:57.364516+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1548,8 +1548,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=NAT&para=CNF&adultos=2&criancas=0&bebes=0&ida=08-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:21:48.014321+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:03:14.655435+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1560,8 +1560,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=NAT&para=CNF&adultos=2&criancas=0&bebes=0&ida=09-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:21:49.980443+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:03:17.619466+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1572,8 +1572,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=NAT&para=CNF&adultos=2&criancas=0&bebes=0&ida=10-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:21:51.443652+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:03:19.890767+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1584,8 +1584,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=NAT&para=CNF&adultos=2&criancas=0&bebes=0&ida=11-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:21:52.490763+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:03:20.773044+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1596,8 +1596,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=FOR&para=CNF&adultos=2&criancas=0&bebes=0&ida=02-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:21:53.345397+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:03:21.856071+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1608,8 +1608,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=FOR&para=CNF&adultos=2&criancas=0&bebes=0&ida=03-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:21:53.994075+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:03:22.651385+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1620,8 +1620,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=FOR&para=CNF&adultos=2&criancas=0&bebes=0&ida=04-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:21:54.560954+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:03:23.474827+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1632,8 +1632,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=FOR&para=CNF&adultos=2&criancas=0&bebes=0&ida=05-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:21:55.354181+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:03:24.202218+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1644,8 +1644,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=FOR&para=CNF&adultos=2&criancas=0&bebes=0&ida=06-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:23:14.592312+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:04:41.415899+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1656,8 +1656,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=FOR&para=CNF&adultos=2&criancas=0&bebes=0&ida=07-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:23:16.627568+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:04:44.834749+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1668,8 +1668,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=FOR&para=CNF&adultos=2&criancas=0&bebes=0&ida=08-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:23:18.118284+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:04:46.849581+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1680,8 +1680,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=FOR&para=CNF&adultos=2&criancas=0&bebes=0&ida=09-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:23:19.144864+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:04:47.843926+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1692,8 +1692,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=FOR&para=CNF&adultos=2&criancas=0&bebes=0&ida=10-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:23:20.016065+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:04:48.997558+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1704,8 +1704,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=FOR&para=CNF&adultos=2&criancas=0&bebes=0&ida=11-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:23:20.672375+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:04:49.646267+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1716,8 +1716,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=REC&para=CNF&adultos=2&criancas=0&bebes=0&ida=02-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:23:21.272603+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:04:50.421352+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1728,8 +1728,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=REC&para=CNF&adultos=2&criancas=0&bebes=0&ida=03-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:23:22.070984+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:04:51.194895+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1740,8 +1740,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=REC&para=CNF&adultos=2&criancas=0&bebes=0&ida=04-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:24:41.132895+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:06:08.138371+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1752,8 +1752,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=REC&para=CNF&adultos=2&criancas=0&bebes=0&ida=05-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:24:43.327690+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:06:11.824275+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1764,8 +1764,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=REC&para=CNF&adultos=2&criancas=0&bebes=0&ida=06-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:24:44.828590+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:06:13.731936+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1776,8 +1776,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=REC&para=CNF&adultos=2&criancas=0&bebes=0&ida=07-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:24:45.830845+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:06:14.738464+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1788,8 +1788,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=REC&para=CNF&adultos=2&criancas=0&bebes=0&ida=08-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:24:46.691635+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:06:16.008046+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1800,8 +1800,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=REC&para=CNF&adultos=2&criancas=0&bebes=0&ida=09-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:24:47.345995+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:06:16.769486+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1812,8 +1812,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=REC&para=CNF&adultos=2&criancas=0&bebes=0&ida=10-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:24:47.913744+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:06:17.491318+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1824,8 +1824,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=REC&para=CNF&adultos=2&criancas=0&bebes=0&ida=11-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:24:48.793925+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:06:18.206144+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1836,8 +1836,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=AJU&para=CNF&adultos=2&criancas=0&bebes=0&ida=02-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:26:07.749736+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:07:34.953924+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1848,8 +1848,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=AJU&para=CNF&adultos=2&criancas=0&bebes=0&ida=03-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:26:10.069915+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:07:38.723490+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1860,8 +1860,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=AJU&para=CNF&adultos=2&criancas=0&bebes=0&ida=04-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:26:11.569806+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:07:40.588597+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1872,8 +1872,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=AJU&para=CNF&adultos=2&criancas=0&bebes=0&ida=05-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:26:12.589245+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:07:41.600897+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1884,8 +1884,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=AJU&para=CNF&adultos=2&criancas=0&bebes=0&ida=06-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:26:13.431218+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:07:42.826898+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1896,8 +1896,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=AJU&para=CNF&adultos=2&criancas=0&bebes=0&ida=07-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:26:14.154182+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:07:43.825165+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1908,8 +1908,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=AJU&para=CNF&adultos=2&criancas=0&bebes=0&ida=08-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:26:14.676893+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:07:44.428511+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1920,8 +1920,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=AJU&para=CNF&adultos=2&criancas=0&bebes=0&ida=09-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:26:15.616668+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:07:45.186269+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1932,8 +1932,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=AJU&para=CNF&adultos=2&criancas=0&bebes=0&ida=10-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:27:34.313951+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:09:01.620513+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1944,8 +1944,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=AJU&para=CNF&adultos=2&criancas=0&bebes=0&ida=11-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:27:36.782290+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:09:05.494599+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1956,8 +1956,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SLZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=02-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:27:38.314754+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:09:07.560574+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1968,8 +1968,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SLZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=03-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:27:39.345616+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:09:08.395960+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1980,8 +1980,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SLZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=04-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:27:40.108268+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:09:09.632801+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -1992,8 +1992,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SLZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=05-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:27:40.799587+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:09:10.863896+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2004,8 +2004,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SLZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=06-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:27:41.470475+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:09:11.438056+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2016,8 +2016,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SLZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=07-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:27:42.384576+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:09:12.123305+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2028,8 +2028,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SLZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=08-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:29:00.868853+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:10:28.360366+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2040,8 +2040,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SLZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=09-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:29:03.457790+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:10:32.243428+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2052,8 +2052,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SLZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=10-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:29:05.093582+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:10:34.613904+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2064,8 +2064,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=SLZ&para=CNF&adultos=2&criancas=0&bebes=0&ida=11-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:29:06.095189+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:10:35.601016+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2076,8 +2076,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JJD&para=CNF&adultos=2&criancas=0&bebes=0&ida=02-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:29:06.839808+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:10:36.533712+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2088,8 +2088,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JJD&para=CNF&adultos=2&criancas=0&bebes=0&ida=03-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:29:07.486915+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:10:37.683535+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2100,8 +2100,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JJD&para=CNF&adultos=2&criancas=0&bebes=0&ida=04-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:29:08.136795+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:10:38.274308+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2112,8 +2112,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JJD&para=CNF&adultos=2&criancas=0&bebes=0&ida=05-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:29:09.095894+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:10:39.071157+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2124,8 +2124,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JJD&para=CNF&adultos=2&criancas=0&bebes=0&ida=06-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:30:27.401522+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:11:55.012966+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2136,8 +2136,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JJD&para=CNF&adultos=2&criancas=0&bebes=0&ida=07-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:30:30.121875+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:11:58.977833+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2148,8 +2148,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JJD&para=CNF&adultos=2&criancas=0&bebes=0&ida=08-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:30:31.786578+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:12:01.382169+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2160,8 +2160,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JJD&para=CNF&adultos=2&criancas=0&bebes=0&ida=09-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:30:32.787947+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:12:02.348998+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2172,8 +2172,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JJD&para=CNF&adultos=2&criancas=0&bebes=0&ida=10-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:30:33.459794+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:12:03.274393+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2184,8 +2184,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=JJD&para=CNF&adultos=2&criancas=0&bebes=0&ida=11-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:30:34.123226+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:12:04.473506+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2196,8 +2196,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=TXF&para=CNF&adultos=2&criancas=0&bebes=0&ida=02-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:30:34.803387+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:12:05.151935+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2208,8 +2208,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=TXF&para=CNF&adultos=2&criancas=0&bebes=0&ida=03-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:30:35.767730+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:12:05.967166+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2220,8 +2220,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=TXF&para=CNF&adultos=2&criancas=0&bebes=0&ida=04-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:31:54.015824+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:13:21.736376+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2232,8 +2232,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=TXF&para=CNF&adultos=2&criancas=0&bebes=0&ida=05-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:31:56.769239+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:13:25.880755+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2244,8 +2244,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=TXF&para=CNF&adultos=2&criancas=0&bebes=0&ida=06-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:31:58.414375+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:13:28.191849+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2256,8 +2256,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=TXF&para=CNF&adultos=2&criancas=0&bebes=0&ida=07-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:31:59.463951+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:13:29.117452+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2268,8 +2268,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=TXF&para=CNF&adultos=2&criancas=0&bebes=0&ida=08-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:32:00.075916+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:13:30.031922+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2280,8 +2280,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=TXF&para=CNF&adultos=2&criancas=0&bebes=0&ida=09-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:32:00.800934+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:13:31.211616+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2292,8 +2292,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=TXF&para=CNF&adultos=2&criancas=0&bebes=0&ida=10-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:32:01.470581+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:13:31.957502+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     },
     {
@@ -2304,8 +2304,8 @@
       "total_pix_brl": null,
       "flight_info": null,
       "url": "https://123milhas.com/v2/busca?de=TXF&para=CNF&adultos=2&criancas=0&bebes=0&ida=11-01-2027&classe=3&is_loyalty=0",
-      "checked_at": "2026-12-19T00:32:02.471785+00:00",
-      "batch_id": "20261218T235714Z",
+      "checked_at": "2026-12-19T11:13:32.824659+00:00",
+      "batch_id": "20261219T103838Z",
       "status": "TOTAL_PIX_NOT_FOUND"
     }
   ]
